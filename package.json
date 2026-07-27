@@ -1,0 +1,28 @@
+{
+  "name": "@laratik/cloudflare-mcp",
+  "version": "0.1.0",
+  "description": "LaraTik's standard Cloudflare MCP config + helper scripts. Drop this repo (or just the .mcp/ folder) into any project to give agents DNS / Workers / KV / R2 / Pages / D1 / Tunnels access.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mcp:start": "npx -y @cloudflare/mcp-server-cloudflare@latest",
+    "mcp:info": "npx -y @cloudflare/mcp-server-cloudflare@latest --help",
+    "dns:list": "node ./scripts/dns-list.mjs",
+    "dns:export": "node ./scripts/dns-export.mjs",
+    "zone:list": "node ./scripts/zone-list.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cloudflare",
+    "dns",
+    "laratik"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "devDependencies": {
+    "undici": "^6.21.0"
+  }
+}
